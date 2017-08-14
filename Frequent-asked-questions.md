@@ -30,7 +30,8 @@ Execution failed for task ':ios-moe:moeLaunch'.
 * Try:
 Run with --stacktrace option to get the stack trace. Run with --info or --debug option to get more log output.
 
-BUILD FAILED```
+BUILD FAILED
+```
 
 Solution found on the old intel multi os engine forum:
 ```Hi Máté,
