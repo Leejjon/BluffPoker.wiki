@@ -12,6 +12,6 @@ If you don't have your phone rooted, you need to grant the app access via the ad
 
 Then in the aLogcat screen, search for "bluffpoker".
 
-# Failed to get debug server (debugserver_error_t returned -256) when deploying on iOS device.
+# Failed to get debug server (debugserver_error_t returned -256) when deploying on iOS device from Windows.
 Connect the iOS device to the OS X host, run the application so that XCode will install the debug server again.
 See the post of "Alexey S" on: https://software.intel.com/en-us/forums/multi-os-engine/topic/605792
