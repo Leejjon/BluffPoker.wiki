@@ -41,4 +41,5 @@ Could you please clarify, do you see exactly the same behavior (the app splash s
 We were not able to reproduce this issue on our side. We saw another issue when the app couldn't be installed to iOS device after the build. Installation failed with error "Failed to get debug server (debugserver_error_t returned -256)". This message means that OS X debug server is not installed on your iOS device. Unfortunately currently it's not possible to install the debug server to iOS device from Windows host and you should connect your device to Mac OS X host first and then build and run any application using Xcode. Xcode will automatically install the debug server to the device and after that you can connect it to the Windows host and use "run" and "debug" buttons from Android Studio. Please note that the debug server will be removed (unmounted) from iOS after device reboot and you have to connect it to OS X host again to install the debug server.
 
 Thanks,
-Alexey```
+Alexey
+```
