@@ -14,4 +14,7 @@ Then in the aLogcat screen, search for "bluffpoker".
 
 # Failed to get debug server (debugserver_error_t returned -256) when deploying on iOS device from Windows.
 Connect the iOS device to the OS X host, run the application so that XCode will install the debug server again.
+
+# Build on mac mini via Android Studio gets stuck at "Verifying".
+Cancel the build and kill the Java process with the Activity Manager. Open the xcode project with xcode and run it from there once. After that you should be able to run it again from Android Studio.
 See the post of "Alexey S" on: https://software.intel.com/en-us/forums/multi-os-engine/topic/605792
