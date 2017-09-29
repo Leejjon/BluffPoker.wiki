@@ -5,5 +5,5 @@
 * Go to Release management -> App releases -> Create Release
 
 # iOS
-* Still need to enroll in the Apple developer program.
-https://discuss.multi-os-engine.org/t/signing-identities-not-found/1218/4
+* Still need to enroll in the Apple developer program: https://developer.apple.com/programs/
+* More instructions I found on the MOE forum: https://discuss.multi-os-engine.org/t/signing-identities-not-found/1218/4
