@@ -18,3 +18,9 @@ Connect the iOS device to the OS X host, run the application so that XCode will 
 # iOS build on mac mini via Android Studio gets stuck at "Verifying".
 Cancel the build and kill the Java process with the Activity Manager. Open the xcode project with xcode and run it from there once. After that you should be able to run it again from Android Studio.
 See the post of "Alexey S" on: https://software.intel.com/en-us/forums/multi-os-engine/topic/605792
+
+# Reason: Incompatible library version: libimobiledevice.dylib requires version 8.0.0 or later, but liblzma.5.dylib provides version 6.0.0
+Install [brew](https://brew.sh/index_nl.html)
+Type `brew install xz`
+
+Source of solution: https://discuss.multi-os-engine.org/t/moe-1-4-0-with-xcode-9-support-is-available-for-testing/1224/5
