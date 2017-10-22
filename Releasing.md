@@ -9,6 +9,6 @@
 * Register an app id in there.
 * In Xcode, go to targets and click on ios-moe. Then click on the "General" tab and check "Automatically manage signing". This will save you tons of trouble with managing provisioning profiles.
 * More instructions I found on the MOE forum: https://discuss.multi-os-engine.org/t/signing-identities-not-found/1218/4
-** Open the Xcode project
-** In Menu Product, choose Archive
-** In the Popup, that appears afterwards, select last build and click ‘Upload to App Store…’
+  * Open the Xcode project
+  * In Menu Product, choose Archive
+  * In the Popup, that appears afterwards, select last build and click ‘Upload to App Store…’
