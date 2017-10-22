@@ -12,3 +12,7 @@
   * Open the Xcode project
   * In Menu Product, choose Archive
   * In the Popup, that appears afterwards, select last build and click ‘Upload to App Store…’
+* If you follow this process, you'll get this:
+![](https://i.imgur.com/arakKSQ.png)
+* I found the solution for that at https://forums.developer.apple.com/thread/86290
+![](https://i.imgur.com/ufuzVUo.png)
